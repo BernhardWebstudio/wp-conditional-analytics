@@ -33,7 +33,7 @@
 		"postcss-rtl": "^2.0.0",
 		"remove-files-webpack-plugin": "^1.5.0",
 		"stylelint-webpack-plugin": "^5.1.0",
-		"svg-spritemap-webpack-plugin": "^4.7.0"
+		"svg-spritemap-webpack-plugin": "^5.1.5"
 	},
 	"files": [
 		"blocks",
